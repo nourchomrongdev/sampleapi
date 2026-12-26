@@ -20,7 +20,9 @@ app.use('/api/student/generate-code', studentRoutes);
 app.use('/api/student/search', studentRoutes);
 
 app.use('/api/tasks', taskRoutes);
-app.use('/api/task/total', taskRoutes);
+app.use('/api/tasks/total', taskRoutes);
+app.use('/api/tasks/add', taskRoutes);
+app.use('/api/tasks/delete/', taskRoutes);
 app.use('/api/connect', connectRoutes);
 
 
